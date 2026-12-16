@@ -1,5 +1,5 @@
 plugins {
-  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.4"
+  id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.5"
   kotlin("plugin.spring") version "2.5.0"
   kotlin("plugin.jpa") version "2.5.0"
 }
@@ -21,14 +21,14 @@ dependencies {
   implementation("org.json:json:20260814")
   implementation("org.postgresql:postgresql:42.7.15")
   implementation("org.ehcache:ehcache:3.12.0")
-  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1") {
+  implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.0") {
     exclude(group = "org.yaml", module = "snakeyaml")
   }
 
   implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
   implementation("org.springframework.boot:spring-boot-starter-webflux")
   implementation("com.fasterxml.uuid:java-uuid-generator:5.2.0")
-  implementation("com.nimbusds:nimbus-jose-jwt:10.11")
+  implementation("com.nimbusds:nimbus-jose-jwt:10.11.1")
 
   runtimeOnly("org.flywaydb:flyway-database-postgresql")
 
@@ -39,7 +39,7 @@ dependencies {
     exclude(group = "io.swagger.core.v3")
   }
   testImplementation("org.testcontainers:postgresql:1.21.4")
-  testImplementation("org.wiremock:wiremock-standalone:3.13.2")
+  testImplementation("org.wiremock:wiremock-standalone:3.13.3")
   testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
   testImplementation("org.springframework.boot:spring-boot-webtestclient")
 }
